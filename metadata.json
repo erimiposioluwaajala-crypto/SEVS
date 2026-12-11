@@ -1,0 +1,6 @@
+{
+  "name": "Emberwatch",
+  "description": "A tactical 2D clockwork-foundry arena action game featuring kinetic dashes, aether shockwaves, and telegraphed construct waves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
